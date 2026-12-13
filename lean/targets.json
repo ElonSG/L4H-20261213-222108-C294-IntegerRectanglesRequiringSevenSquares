@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "9f8fe5223c2421d84b26c659269cc46b42ee69e1e2e1cafdd849c06d90545b81",
-      "source": {
-        "revision": "60f445f0e423d060c31166c600cfb4bb77328795",
-        "path": "README.md",
-        "sha256": "50380af31dd2ded4c009fdbad6c6b69ff93cda8459de4a9cd4347334dbad3a26",
-        "authors": [
-          "Omer Tal"
-        ],
-        "locator": "Section 1.1, ordered classification, page 1",
-        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
-      },
       "reading": {
         "en": {
           "statement": "For positive integer dimensions $h\\le w$, a tileable rectangle needs a square of side length $7$ exactly at $(7,7),(7,14),(7,17),(7,21),(7,27),(9,14),(9,17)$. Tileability permits integer square sides at least $2$. Needing side length $7$ means every such tiling contains such a square.",
@@ -35,7 +23,43 @@
           "title": "必须使用边长为七的正方形的整数矩形",
           "value": "这个充要条件同时核验各个例外的可铺砌性和七边长方块的必要性，也排除其余尺寸。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The order condition includes square rectangles and represents each rotation class once.",
+        "correspondence": {
+          "conclusion": "For positive integer dimensions $h\\le w$, a tileable rectangle needs a square of side length $7$ exactly at $(7,7),(7,14),(7,17),(7,21),(7,27),(9,14),(9,17)$. Tileability permits integer square sides at least $2$. Needing side length $7$ means every such tiling contains such a square.",
+          "correspondence": "The full equivalence decides both existence of a tiling and necessity of the special square for each listed rectangle, and excludes every other ordered size.",
+          "definitions": "A tiling is a finite set of axis-parallel squares with integer side lengths, contained in the rectangle. Each point of the half-open rectangle belongs to exactly one half-open square. The model allows real corner coordinates. Along any horizontal or vertical line avoiding tile vertices, successive tile widths or heights are integers, so the relevant tile coordinates are integers.",
+          "hypotheses": "Dimensions and allowed side lengths use the bounds written in the proposition.",
+          "reviewer": "site-review-BvMRJSe_4qPkL8a3mLoZmkOfq3lydcAzlE7IkViRnq0",
+          "scope": "Section 1.1, ordered classification, page 1",
+          "source_statement": "$\\begin{gathered}7\\times 7,\\quad 7\\times 14,\\quad 7\\times 17,\\quad 7\\times 21,\\quad 7\\times 27,\\\\9\\times 14,\\quad 9\\times 17.\\end{gathered}$"
+        },
+        "dependencies": "Lean natural and real arithmetic, Mathlib finite sets, and the tile coverage definitions in the file.",
+        "domains": "Natural-number dimensions and side lengths, real corner coordinates, and finite tilings.",
+        "evidence": {
+          "audit_sha256": "56f669ab3f0e0d630d1d2a78f67b1a16ddcfb02b91e1a1ce2e8993c40b023d1b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5e6811abb9340f4e3b3361b774b60ad78b5ff852df37c665d09b51e6e22f4ec0"
+        },
+        "nonvacuity": "The seven by seven square uses one tile of side length seven.",
+        "preparer": "site-publication-60f445f0e423d060c31166c600cfb4bb77328795",
+        "reviewer": "site-review-BvMRJSe_4qPkL8a3mLoZmkOfq3lydcAzlE7IkViRnq0",
+        "source_sha256": "50380af31dd2ded4c009fdbad6c6b69ff93cda8459de4a9cd4347334dbad3a26",
+        "target_digest": "9f8fe5223c2421d84b26c659269cc46b42ee69e1e2e1cafdd849c06d90545b81"
+      },
+      "source": {
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 1.1, ordered classification, page 1",
+        "path": "README.md",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026.",
+        "revision": "60f445f0e423d060c31166c600cfb4bb77328795",
+        "sha256": "50380af31dd2ded4c009fdbad6c6b69ff93cda8459de4a9cd4347334dbad3a26"
+      },
+      "state": "ready",
+      "target_digest": "9f8fe5223c2421d84b26c659269cc46b42ee69e1e2e1cafdd849c06d90545b81"
     }
   }
 }
