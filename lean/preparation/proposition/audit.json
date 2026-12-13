@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "最窄的正矩形仍纳入量词。短边八只能留下高度一，短边至少十可作无七铺砌。",
+      "clause": "source-claim",
+      "conclusion": "双向蕴含逐项给出高七的五个宽度、高九的两个宽度，并排除任何其他有序尺寸。",
+      "definitions": "半开区域上的逐点唯一覆盖表示无重叠和无空洞。沿截线，整数边长推出各方块坐标的整性。",
+      "dependencies": "需用细分、两个窄条半群和宽六归约，不能把固定计算样本等同于全称证明。",
+      "hypotheses": "允许的单个方块边长至少二，且只对存在合法铺砌的矩形要求七方块的必要性。",
+      "nonvacuity": "七乘七有一个合法的单方块铺砌，七高和九高又各有非正方形的案例。",
+      "quantifiers": "对两个正自然数边长作全称量化，以短边在前消除旋转后的重复。",
+      "scope_and_credit": "固定稿第1节给出七项分类，二〇二三论文第3节是由该分类回答的早期问题。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5e6811abb9340f4e3b3361b774b60ad78b5ff852df37c665d09b51e6e22f4ec0",
+  "repository": "lean4human/L4H-20261213-222108-C294-IntegerRectanglesRequiringSevenSquares",
+  "reviewer_operation": "site-review-BvMRJSe_4qPkL8a3mLoZmkOfq3lydcAzlE7IkViRnq0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第1页准确列出七对尺寸。定义要求存在至少一种合法铺砌，并排除避开七方块的合法铺砌。独立搜索在宽零至四十五复现七个例外。 已逐项核对固定版和 Lean 的量词、边界、覆盖及引用。",
+  "source_digest": "50380af31dd2ded4c009fdbad6c6b69ff93cda8459de4a9cd4347334dbad3a26",
+  "target_id": "proposition"
+}
